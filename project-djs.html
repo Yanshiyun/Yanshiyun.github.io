@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>独角兽设计规范 · YSY STUDIO</title>
+  <link rel="stylesheet" href="css/site.css?v=20261228d">
+  <link rel="stylesheet" href="css/djs.css?v=20261228d">
+</head>
+<body class="djs-body">
+  <main class="long-frame" style="--h: 9345">
+    <div class="long djs-page">
+      <div class="cover"><img src="assets/djs/cover.png" alt=""></div>
+
+      <a class="page-logo" href="index.html"><img src="assets/logo.svg" alt="YSY STUDIO"></a>
+      <a class="djs-back" href="index.html#work">
+        <img src="assets/djs/back.svg" alt="">
+        <span>返回</span>
+      </a>
+
+      <div class="lead">
+        <p>独角兽设计规范的出现主要是为了解决独角兽用户后台系统存在的各种视觉及体验类问题的。</p>
+        <p>独角兽用户后台是一款B端系统，在项目初期团队以敏捷开发方式进行研发，在视觉设计和交互设计上埋下了不少问题隐患。</p>
+        <p>这套规范将从整体视觉、研发效率以及交互体验等方面深度优化独角兽现有产品以及未来迭代产品。</p>
+      </div>
+
+      <p class="h" style="top:2260px">颜色系统</p>
+      <p class="copy" style="top:2327px">通过对原网站的提炼，再经过反复推敲和验证，最终得到全新的主题色。然后根据新的主题色使用HSB 色彩模型调试出系统色和中性色以及扩展色。为了让设计变得更有趣我们借鉴了Ant Design调色公式，给每个颜色都衍生出了一套色板，方便后续的设计研究。</p>
+      <div class="palette" style="left:987px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-1.png" alt=""></div>
+      <div class="palette" style="left:1246px;top:2279px;width:228px;height:406px"><img src="assets/djs/palette-2.png" alt=""></div>
+      <div class="palette" style="left:1506px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-3.png" alt=""></div>
+      <div class="palette" style="left:987px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-4.png" alt=""></div>
+      <div class="palette" style="left:1246px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-5.png" alt=""></div>
+      <div class="palette" style="left:1506px;top:2715px;width:227px;height:406px"><img src="assets/djs/palette-6.png" alt=""></div>
+
+      <p class="h" style="top:3340px">字体规范</p>
+      <div class="copy" style="top:3407px">
+        <p>通过调研我们发现绝大多数的用户都使用的是低配办公电脑，极少数用户使用苹果电脑甚至自己的电脑设备，所以普通中文字体的选用我们采用macOS和Windows系统字体PingFang SC和Microsoft YaHei。英文和部分特大型数字我们采用谷歌免费商用字体Nunito来增加页面的设计感。</p>
+        <p>然后我们对旧网站的页面结构进行分析，收集出现的不同字号和字重的数量，并对其整理优化，得到了字体组件库。</p>
+      </div>
+      <div class="shot type-shot"><img src="assets/djs/type.png" alt=""></div>
+
+      <p class="h" style="top:4420px">布局规范</p>
+      <p class="copy" style="top:4487px">经过对旧网站的信息采集和产品功能说明的拆解，整套系统将在24栅格的基础上展开。网站整体结构依旧是抽屉导航栏的布局，但由于前期研发没有考虑下拉和英文的环境，这次我们采用弹性布局，并制定好比例参数。</p>
+      <div class="shot layout-shot"><img src="assets/djs/layout.png" alt=""></div>
+
+      <p class="h" style="top:5500px">抽屉组件规范</p>
+      <div class="copy" style="top:5567px">
+        <p>旧网站最需要关注的问题是交互操作的反馈形式，很多地方过于直接甚至不礼貌。这里需要对所有界面交互的权重重新进行定义。在此期间需要引入一个很关键的组件——抽屉。</p>
+        <p>抽屉组件是一个可以不中断当前操作并且表现能力强的相对温和的反馈组件。在旧网站中很多表单、时间轴、长文消息都很适合这个组件。介于功能需求抽屉组件会出现叠加现象。这里的叠加规则也是根据高层级抽屉和低层级抽屉不同形态进行规律展开的。</p>
+      </div>
+      <div class="drawer-fig" style="left:1002px;top:5487px;width:283px;height:370px"><img src="assets/djs/drawer-1.png" alt=""></div>
+      <div class="drawer-fig" style="left:1560px;top:5485px;width:216px;height:372px"><img src="assets/djs/drawer-2.png" alt=""></div>
+      <div class="drawer-fig" style="left:1002px;top:5960px;width:774px;height:436px"><img src="assets/djs/drawer-3.png" alt=""></div>
+
+      <p class="h" style="top:6580px">图标</p>
+      <p class="copy copy-wide" style="top:6647px">图标是基于24px*24px定制。对于其他大小尺寸的图标需经过矢量专曲再进行进行等比缩放进行使用。</p>
+      <img class="ico" src="assets/djs/icons/589-13163.svg" alt="" style="left:1535.96px;top:6772.00px;width:50.04px;height:50.17px">
+      <img class="ico" src="assets/djs/icons/589-13164.svg" alt="" style="left:1269.08px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13165.svg" alt="" style="left:1402.52px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13166.svg" alt="" style="left:468.44px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13167.svg" alt="" style="left:335.00px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13168.svg" alt="" style="left:468.44px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13169.svg" alt="" style="left:1002.20px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13170.svg" alt="" style="left:735.32px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13171.svg" alt="" style="left:1135.64px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13172.svg" alt="" style="left:868.76px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13173.svg" alt="" style="left:601.88px;top:6772.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13174.svg" alt="" style="left:1535.96px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13175.svg" alt="" style="left:335.00px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13176.svg" alt="" style="left:335.00px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13177.svg" alt="" style="left:468.44px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13178.svg" alt="" style="left:601.88px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13179.svg" alt="" style="left:735.32px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13180.svg" alt="" style="left:868.76px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13181.svg" alt="" style="left:1002.20px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13182.svg" alt="" style="left:1135.64px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13183.svg" alt="" style="left:1269.08px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13184.svg" alt="" style="left:1535.96px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13185.svg" alt="" style="left:335.00px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13186.svg" alt="" style="left:1402.52px;top:6863.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13187.svg" alt="" style="left:468.44px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13188.svg" alt="" style="left:601.88px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13189.svg" alt="" style="left:735.32px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13190.svg" alt="" style="left:1002.20px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13191.svg" alt="" style="left:868.76px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13192.svg" alt="" style="left:1135.64px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13193.svg" alt="" style="left:1269.08px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13194.svg" alt="" style="left:1402.52px;top:6955.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13195.svg" alt="" style="left:601.88px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13196.svg" alt="" style="left:1402.52px;top:7139.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13197.svg" alt="" style="left:1269.08px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13198.svg" alt="" style="left:735.32px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13199.svg" alt="" style="left:868.76px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13200.svg" alt="" style="left:1135.64px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13201.svg" alt="" style="left:1002.20px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13202.svg" alt="" style="left:468.44px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13203.svg" alt="" style="left:601.88px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13204.svg" alt="" style="left:335.00px;top:7138.96px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13205.svg" alt="" style="left:1135.64px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13206.svg" alt="" style="left:1269.08px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13207.svg" alt="" style="left:1402.52px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13208.svg" alt="" style="left:1535.96px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13209.svg" alt="" style="left:735.32px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13210.svg" alt="" style="left:1002.20px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13211.svg" alt="" style="left:868.76px;top:7047.22px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13243.svg" alt="" style="left:1536.00px;top:7139.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13213.svg" alt="" style="left:735.32px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13214.svg" alt="" style="left:601.88px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13215.svg" alt="" style="left:335.00px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13216.svg" alt="" style="left:468.44px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13217.svg" alt="" style="left:868.76px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13218.svg" alt="" style="left:1002.20px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13219.svg" alt="" style="left:1135.64px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13220.svg" alt="" style="left:1269.08px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13221.svg" alt="" style="left:1402.52px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13222.svg" alt="" style="left:1535.96px;top:7302.00px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13223.svg" alt="" style="left:335.00px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13224.svg" alt="" style="left:468.44px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13225.svg" alt="" style="left:601.88px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13226.svg" alt="" style="left:735.32px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13227.svg" alt="" style="left:868.76px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13228.svg" alt="" style="left:1002.20px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13229.svg" alt="" style="left:1135.64px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13230.svg" alt="" style="left:1269.08px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13231.svg" alt="" style="left:1402.52px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13232.svg" alt="" style="left:1535.96px;top:7393.74px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13233.svg" alt="" style="left:335.00px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13234.svg" alt="" style="left:468.44px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13235.svg" alt="" style="left:601.88px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13236.svg" alt="" style="left:735.32px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13237.svg" alt="" style="left:1402.52px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13238.svg" alt="" style="left:1535.96px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13239.svg" alt="" style="left:1269.08px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13240.svg" alt="" style="left:1135.64px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13241.svg" alt="" style="left:868.76px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/589-13242.svg" alt="" style="left:1002.20px;top:7485.48px;width:50.04px;height:50.04px">
+      <img class="ico" src="assets/djs/icons/doc-lines.svg" alt="" style="left:610.22px;top:7051.39px;width:34.12px;height:39.62px">
+      <img class="ico" src="assets/djs/icons/sum-inner.svg" alt="" style="left:1142.94px;top:6777.69px;width:35.46px;height:38.54px">
+
+      <p class="h" style="top:7813px">组件库</p>
+
+      <div class="card-base" style="left:100px;top:7900px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:100px;top:7900px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:120px;top:8159px">按钮</p>
+      <div class="ui btn btn-primary" style="left:194px;top:7974px">我是按钮</div>
+      <div class="ui btn btn-text" style="left:321px;top:7980px">我是按钮</div>
+      <div class="ui btn btn-outline" style="left:194px;top:8030px">我是按钮</div>
+      <div class="ui btn btn-secondary" style="left:310px;top:8030px">我是按钮</div>
+
+      <div class="card-base" style="left:540px;top:7900px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:540px;top:7900px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:560px;top:8159px">图标按钮</p>
+      <div class="ui btn btn-secondary btn-icon-text" style="left:654px;top:7974px"><img src="assets/djs/ui/import.svg" alt="">我是按钮</div>
+      <div class="ui btn btn-secondary btn-icon" style="left:790px;top:7974px;background:#f5f5f5"><img src="assets/djs/ui/import.svg" alt=""></div>
+      <div class="ui btn btn-icon" style="left:654px;top:8030px;background:#f0f6ff"><img src="assets/djs/ui/import-blue.svg" alt=""></div>
+      <div class="ui btn btn-icon-text" style="left:710px;top:8030px;background:#f0f6ff;color:#3165f5"><img src="assets/djs/ui/import-blue.svg" alt="">我是按钮</div>
+
+      <div class="card-base" style="left:980px;top:7900px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:980px;top:7900px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1000px;top:8159px">输入框</p>
+      <div class="ui field" style="left:1070px;top:7974px;width:220px"><span>独角兽规范</span><img src="assets/djs/ui/search.svg" alt=""></div>
+      <div class="ui field field-focus" style="left:1070px;top:8030px;width:220px"><span>独角兽规范</span><i class="caret"></i><img src="assets/djs/ui/search.svg" alt=""></div>
+
+      <div class="card-base" style="left:1420px;top:7900px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:1420px;top:7900px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1440px;top:8159px">标签输入框</p>
+      <div class="ui tag-field" style="left:1491px;top:8002px">
+        <span class="tag">一个标签<img src="assets/djs/ui/close.svg" alt=""></span>
+        <span class="tag">一个标签<img src="assets/djs/ui/close.svg" alt=""></span>
+        <span class="tag-more">+3</span>
+        <img class="clear" src="assets/djs/ui/clear.svg" alt="">
+      </div>
+
+      <div class="card-base" style="left:100px;top:8240px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:100px;top:8240px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:120px;top:8499px">选择器</p>
+      <div class="ui select" style="left:190px;top:8288px"><span>请选择省份</span><img src="assets/djs/ui/arrow-up.svg" alt=""></div>
+      <div class="ui menu" style="left:190px;top:8330px"><p>陕西省</p><p>河南省</p><p>四川省</p></div>
+
+      <div class="card-base" style="left:540px;top:8240px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:540px;top:8240px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:560px;top:8499px">下拉菜单</p>
+      <img class="ui" src="assets/djs/ui/dropdown-b.svg" alt="" style="left:647px;top:8291px;width:66.75px;height:138.58px">
+      <img class="ui" src="assets/djs/ui/dropdown-a.svg" alt="" style="left:758.28px;top:8288px;width:86.64px;height:143.03px">
+
+      <div class="card-base" style="left:980px;top:8240px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:980px;top:8240px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1000px;top:8499px">时间选择器</p>
+      <img class="ui" src="assets/djs/ui/time.svg" alt="" style="left:1126.96px;top:8278px;width:106.04px;height:165px">
+
+      <div class="card-base" style="left:1420px;top:8240px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:1420px;top:8240px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1440px;top:8499px">选框</p>
+      <div class="ui check" style="left:1580px;top:8314px"><img src="assets/djs/ui/check-off.svg" alt="">全部选择</div>
+      <div class="ui check" style="left:1580px;top:8354px"><img src="assets/djs/ui/check-on.svg" alt="">全部选择</div>
+      <div class="ui check" style="left:1580px;top:8394px"><img src="assets/djs/ui/check-mid.svg" alt="">全部选择</div>
+
+      <div class="card-base" style="left:100px;top:8580px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:100px;top:8580px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:120px;top:8839px">开关</p>
+      <div class="ui switch" style="left:250px;top:8672px"><img src="assets/djs/ui/switch-on.svg" alt=""></div>
+      <div class="ui switch" style="left:310px;top:8672px"><img src="assets/djs/ui/switch-off.svg" alt=""></div>
+      <div class="ui switch" style="left:250px;top:8716px"><img src="assets/djs/ui/switch-disabled.svg" alt=""></div>
+      <div class="ui switch-load" style="left:310px;top:8716px"><img src="assets/djs/ui/switch-loading.svg" alt=""></div>
+
+      <div class="card-base" style="left:540px;top:8580px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:540px;top:8580px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:560px;top:8839px">反馈气泡</p>
+      <div class="ui pop" style="left:606px;top:8641px;width:268px">
+        <div class="pop-card feedback">
+          <div class="feedback-top"><img src="assets/djs/ui/warn.svg" alt=""><p>删除后，分享处的链接将失效，<br>是否确认？</p></div>
+          <div class="feedback-actions"><span class="mini mini-cancel">取消</span><span class="mini mini-ok">确定</span></div>
+        </div>
+        <img class="pop-arrow" src="assets/djs/ui/arrow-up-white.svg" alt="" style="margin-left:0">
+      </div>
+
+      <div class="card-base" style="left:980px;top:8580px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:980px;top:8580px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1000px;top:8839px">提示气泡</p>
+      <div class="ui pop" style="left:1084px;top:8660px;width:192px">
+        <div class="pop-card tip">这是一段文案，这是一段文案</div>
+        <img class="pop-arrow" src="assets/djs/ui/tip-arrow.svg" alt="" style="display:block;margin:0 auto">
+      </div>
+
+      <div class="card-base" style="left:1420px;top:8580px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:1420px;top:8580px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1440px;top:8839px">选项气泡</p>
+      <div class="ui pop" style="left:1550px;top:8630px;width:141px">
+        <img class="pop-arrow" src="assets/djs/ui/menu-arrow-down.svg" alt="" style="display:block;margin:0 auto">
+        <div class="pop-card menu-pop">
+          <div class="menu-item"><img src="assets/djs/ui/bubble.svg" alt="">这是子项</div>
+          <div class="menu-item"><img src="assets/djs/ui/bubble.svg" alt="">这是子项</div>
+          <div class="menu-item"><img src="assets/djs/ui/bubble.svg" alt="">这是子项</div>
+        </div>
+      </div>
+
+      <div class="card-base" style="left:100px;top:8920px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:100px;top:8920px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:120px;top:9179px">文字气泡</p>
+      <div class="ui text-pop" style="left:225px;top:8973px"><img src="assets/djs/ui/text-arrow.svg" alt=""><div><p>我是文字气泡，请多</p><p>多关照</p></div></div>
+      <div class="ui text-pop" style="left:225px;top:9055px"><img src="assets/djs/ui/text-arrow.svg" alt=""><div><p>我是文字气泡，请多</p><p>多关照</p></div></div>
+
+      <div class="card-base" style="left:540px;top:8920px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:540px;top:8920px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:560px;top:9179px">表格</p>
+      <div class="clip" style="left:608px;top:8969px;width:265px;height:142.12px">
+        <img src="assets/djs/ui/table.svg" alt="" style="left:0;top:0;width:265px;height:137.74px">
+        <img src="assets/djs/ui/table-border.svg" alt="" style="left:0.15px;top:0.14px;width:264.7px;height:141.84px">
+      </div>
+
+      <div class="card-base" style="left:980px;top:8920px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:980px;top:8920px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1000px;top:9179px">切换标签</p>
+      <div class="ui tabs-line" style="left:1096px;top:8989px">
+        <div class="tabs-row">
+          <div class="tab-item on">选项<img src="assets/djs/ui/tab-line.svg" alt=""></div>
+          <div class="tab-item">选项<img src="assets/djs/ui/tab-line-off.svg" alt=""></div>
+          <div class="tab-item">选项<img src="assets/djs/ui/tab-line-off.svg" alt=""></div>
+        </div>
+        <img class="base" src="assets/djs/ui/tab-base.svg" alt="">
+      </div>
+      <div class="ui tabs-pill" style="left:1062px;top:9051px">
+        <span class="on">选项</span><span class="off">选项</span><span class="off">选项</span>
+      </div>
+
+      <div class="card-base" style="left:1420px;top:8920px;width:400px;height:300px"></div>
+      <div class="card-face" style="left:1420px;top:8920px;width:400px;height:240px"></div>
+      <p class="card-label" style="left:1440px;top:9179px">页卡标签</p>
+      <div class="clip" style="left:1420px;top:8920px;width:400px;height:240px">
+        <img src="assets/djs/ui/pagetab-bg.svg" alt="" style="left:43px;top:48px;width:471px;height:276px">
+        <img src="assets/djs/ui/pagetab-body.svg" alt="" style="left:95px;top:125.4px;width:397px;height:198.6px">
+        <img src="assets/djs/ui/pagetab-bar.svg" alt="" style="left:95px;top:90.8px;width:397px;height:34.6px">
+      </div>
+    </div>
+  </main>
+</body>
+</html>

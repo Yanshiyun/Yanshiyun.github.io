@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1835" height="2690" viewBox="0 0 1835 2690" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000003583">
+<mask id="mask0_593_15673" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1835" height="2690">
+<path id="Rectangle 559" d="M0 64.0001C0 41.598 0 30.3969 4.35974 21.8404C8.19467 14.3139 14.3139 8.19471 21.8404 4.35977C30.3968 3.05176e-05 41.5979 3.05176e-05 64 3.05176e-05H1771C1793.4 3.05176e-05 1804.6 3.05176e-05 1813.16 4.35977C1820.69 8.19471 1826.81 14.3139 1830.64 21.8404C1835 30.3969 1835 41.5979 1835 64V2626C1835 2648.4 1835 2659.6 1830.64 2668.16C1826.81 2675.69 1820.69 2681.81 1813.16 2685.64C1804.6 2690 1793.4 2690 1771 2690H64C41.5979 2690 30.3968 2690 21.8404 2685.64C14.3139 2681.81 8.19467 2675.69 4.35974 2668.16C0 2659.6 0 2648.4 0 2626V64.0001Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_593_15673)">
+<circle id="Ellipse 455" cx="141.5" cy="2594.5" r="1296.5" fill="white" fill-opacity="0.06"/>
+<ellipse id="Ellipse 456" cx="141.5" cy="2575" rx="833.5" ry="834" fill="white" fill-opacity="0.1"/>
+<circle id="Ellipse 457" cx="142.5" cy="2586.5" r="502.5" fill="white" fill-opacity="0.2"/>
+<circle id="Ellipse 459" cx="1729" cy="-175" r="885" fill="white" fill-opacity="0.1"/>
+<circle id="Ellipse 460" cx="905" cy="-236" r="517" fill="white" fill-opacity="0.1"/>
+</g>
+</g>
+</svg>

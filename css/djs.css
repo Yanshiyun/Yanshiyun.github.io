@@ -1,0 +1,447 @@
+@font-face {
+  font-family: "OPPO Sans 4.0";
+  src: url("../fonts/OPPO Sans 4.0.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body.djs-body {
+  background: #f3f4f6;
+  background-image: none;
+}
+
+.djs-page {
+  --view: calc(100vw / var(--fit));
+  --side: calc((var(--view) - 1920px) / 2);
+  height: 9345px;
+  background: #f3f4f6;
+  color: #000;
+  font-family: "OPPO Sans 4.0", "PingFang SC", sans-serif;
+  font-weight: 500;
+}
+
+.djs-page img { display: block; }
+
+.djs-back {
+  position: absolute;
+  left: 1817px;
+  top: 29px;
+  width: 79px;
+  height: 28px;
+  z-index: 3;
+  color: #433b35;
+  text-decoration: none;
+}
+
+.djs-back img {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 21.414px;
+  height: 18px;
+}
+
+.djs-back span {
+  position: absolute;
+  left: 31px;
+  top: 0;
+  width: 48px;
+  height: 28px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: right;
+}
+
+.cover {
+  position: absolute;
+  left: calc(var(--side) * -1);
+  top: 0;
+  width: var(--view);
+  height: 1080px;
+  overflow: hidden;
+}
+
+.cover img {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: var(--view);
+  height: calc(1080px * var(--view) / 1920px);
+  max-width: none;
+  transform: translateX(-50%);
+}
+
+.lead,
+.copy,
+.h {
+  position: absolute;
+  margin: 0;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.lead {
+  left: 144px;
+  top: 1197px;
+  width: 1632px;
+  font-size: 80px;
+}
+
+.lead p { margin: 0; }
+
+.h {
+  left: 100px;
+  font-size: 40px;
+  white-space: nowrap;
+}
+
+.copy {
+  left: 100px;
+  width: 634px;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+.copy p { margin: 0; }
+
+.copy-wide {
+  width: 1740px;
+}
+
+.shot { position: absolute; overflow: hidden; }
+.shot img { position: absolute; max-width: none; }
+
+.palette { position: absolute; }
+.palette img { width: 100%; height: 100%; }
+
+.type-shot {
+  left: 995px;
+  top: 3299px;
+  width: 753px;
+  height: 962px;
+}
+
+.type-shot img {
+  left: 0;
+  top: -0.01%;
+  width: 140.7%;
+  height: 100.02%;
+}
+
+.layout-shot {
+  left: 866px;
+  top: 4576px;
+  width: 1011px;
+  height: 569px;
+}
+
+.layout-shot img {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.drawer-fig { position: absolute; }
+.drawer-fig img { width: 100%; height: 100%; }
+
+.ico { position: absolute; }
+
+.card-label {
+  position: absolute;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.djs-page .card-base,
+.djs-page .card-face {
+  position: absolute;
+  bottom: auto;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transition: none;
+}
+
+.djs-page .card-base { background: #dcdee3; }
+.djs-page .card-face { background: #fff; overflow: hidden; }
+
+.ui {
+  position: absolute;
+  font-family: "PingFang SC", sans-serif;
+  font-weight: 400;
+  color: #000;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: normal;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.btn-primary { background: #3165f5; color: #fff; padding: 8px 20px; }
+.btn-secondary { background: #f5f5f5; color: #000; padding: 8px 20px; }
+.btn-outline { border: 1px solid #ccc; color: #000; padding: 7px 19px; }
+.btn-text { color: #3165f5; padding: 2px 8px; border-radius: 6px; }
+.btn-icon-text { gap: 4px; padding: 8px 20px; }
+.btn-icon { width: 36px; height: 36px; padding: 10px; }
+.btn img { width: 16px; height: 16px; }
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+.field span { flex: 1; }
+.field img { width: 20px; height: 20px; }
+.field-focus {
+  border-color: #3165f5;
+  box-shadow: 0 0 2px #adcbff;
+}
+
+.caret {
+  width: 0;
+  height: 14px;
+  border-left: 1px solid #3165f5;
+}
+
+.tag-field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  width: 257px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 6px 12px 6px 6px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.tag img { width: 12px; height: 12px; }
+.tag-more { padding: 2px 8px; font-size: 14px; }
+.tag-field .clear { width: 14px; height: 14px; margin-left: auto; }
+
+.select {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+  width: 220px;
+  border: 1px solid #3165f5;
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 0 2px #adcbff;
+  font-size: 14px;
+}
+
+.select span { flex: 1; opacity: 0.3; }
+.select img { width: 16px; height: 16px; }
+
+.menu {
+  box-sizing: border-box;
+  width: 220px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 6px;
+  filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.1));
+}
+
+.menu p {
+  margin: 0;
+  padding: 5px 8px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+.check img { width: 16px; height: 16px; }
+
+.switch { width: 40px; height: 24px; }
+.switch img { width: 100%; height: 100%; }
+.switch-load {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  width: 40px;
+  height: 24px;
+  padding: 4px;
+  border-radius: 18px;
+  background: #3165f5;
+  opacity: 0.3;
+}
+.switch-load img { width: 16px; height: 16px; }
+
+.pop {
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+  font-family: "PingFang SC", sans-serif;
+}
+
+.pop-card {
+  background: #fff;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.feedback {
+  width: 268px;
+  padding: 16px;
+}
+
+.feedback-top {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.feedback-top img { width: 24px; height: 24px; }
+.feedback-top p { margin: 0; font-size: 14px; line-height: normal; }
+.feedback-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 12px;
+}
+
+.mini {
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.mini-cancel { background: #f5f5f5; }
+.mini-ok { background: #3165f5; color: #fff; }
+
+.pop-arrow {
+  width: 52px;
+  height: 8px;
+}
+
+.tip {
+  width: 192px;
+  padding: 16px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+.menu-pop {
+  width: 141px;
+  padding: 6px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.menu-item img { width: 20px; height: 20px; }
+
+.text-pop {
+  display: flex;
+  align-items: center;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+}
+
+.text-pop img { width: 8px; height: 32px; }
+.text-pop div {
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-family: "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.text-pop p { margin: 0; }
+
+.tabs-line {
+  width: 168px;
+  font-family: "PingFang SC", sans-serif;
+}
+
+.tabs-row {
+  display: flex;
+  gap: 4px;
+  padding: 0 8px;
+}
+
+.tab-item {
+  width: 48px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 16px;
+  padding: 4px 0 8px;
+}
+
+.tab-item.on { color: #3165f5; font-weight: 500; }
+.tab-item img { width: 48px; height: 2px; margin: 8px auto 0; }
+.tabs-line .base { width: 168px; height: 1px; }
+
+.tabs-pill {
+  display: flex;
+  background: #f3f4f6;
+  border-radius: 10000px;
+  padding: 4px;
+  font-family: "PingFang SC", sans-serif;
+}
+
+.tabs-pill span {
+  width: 76px;
+  padding: 8px 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 16px;
+  border-radius: 23px;
+}
+
+.tabs-pill .on { background: #fff; font-weight: 500; }
+.tabs-pill .off { opacity: 0.3; }
+
+.clip { position: absolute; overflow: hidden; }
+.clip img { position: absolute; max-width: none; }

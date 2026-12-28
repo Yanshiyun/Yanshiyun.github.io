@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YSY STUDIO</title>
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <link rel="stylesheet" href="css/site.css?v=20261209a">
+  <script>
+    history.scrollRestoration = "manual";
+    var openedByReload = performance.getEntriesByType("navigation")[0];
+    openedByReload = openedByReload && openedByReload.type === "reload";
+    if (openedByReload) {
+      if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    } else if (location.hash === "#work") {
+      document.documentElement.classList.add("at-work", "skip-intro");
+    }
+  </script>
+</head>
+<body class="home">
+  <div class="snap" id="snap">
+    <section class="screen" id="cover">
+      <div class="stage">
+        <img class="sticker sun enter-rest" src="assets/sun.png" alt="">
+        <img class="sticker hand enter-rest" src="assets/hand.png" alt="">
+        <img class="sticker arrow-left enter-rest" src="assets/arrow-left.png" alt="">
+        <img class="sticker arrow-right enter-rest" src="assets/arrow-right.png" alt="">
+        <span class="badge badge-here enter-rest">这里是</span>
+        <span class="badge badge-hall enter-rest">设计师展馆</span>
+        <img class="sticker underline enter-logo" src="assets/underline.svg" alt="">
+        <p class="intro enter-rest">嘿！我是好多云，是一名交互界面设计师。<br>这是我的个人展馆，里面有令我难忘且自豪的项目经历，和一些突发奇想的创意。<br>如果你被里面的内容吸引了，非常欢迎你找我聊天。</p>
+        <img class="sticker megaphone enter-rest" src="assets/megaphone.png" alt="">
+        <button class="work-link enter-rest" id="to-work" type="button">
+          工作经历
+          <svg class="chevron" viewBox="-1.5 -1.5 27 33" aria-hidden="true">
+            <path d="M0 0 L12 12 L24 0" fill="none" stroke="#433b35" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+            <path d="M0 17 L12 29 L24 17" fill="none" stroke="#433b35" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+          </svg>
+        </button>
+      </div>
+    </section>
+    <section class="screen" id="work">
+      <div class="stage">
+        <div class="wheel" id="wheel"></div>
+        <a class="about-link" href="about.html">
+          <img src="assets/avatar.png" alt="">
+          关于作者
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <div class="hud">
+    <div class="stage">
+      <a class="logo enter-logo" id="logo" href="index.html">
+        <img src="assets/logo.svg" alt="YSY STUDIO">
+      </a>
+      <button class="contact-btn enter-rest" id="open-contact" type="button" aria-label="联系作者">
+        <img src="assets/contact.svg" alt="">
+      </button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <button class="drawer-dim" id="close-dim" type="button" aria-label="关闭联系方式"></button>
+    <div class="drawer-sheet" role="dialog" aria-label="联系方式">
+      <div class="drawer-copy">
+        <button class="drawer-close" id="close-contact" type="button" aria-label="关闭"></button>
+        <p class="hello">很高兴认识你<br>我们接下来要创做点什么？</p>
+        <p class="mail"><span>邮箱</span><a href="mailto:1054100788@qq.com">1054100788@qq.com</a></p>
+        <p class="tel"><span>电话</span><a href="tel:18629454840">18629454840</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">内容即将到来</div>
+  <script src="js/magic-wheel.js?v=20261209b"></script>
+  <script src="js/home.js?v=20261228e"></script>
+</body>
+</html>
