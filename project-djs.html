@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>独角兽设计规范 · YSY STUDIO</title>
-  <link rel="stylesheet" href="css/site.css?v=20261228d">
-  <link rel="stylesheet" href="css/djs.css?v=20261228d">
+  <link rel="preload" href="fonts/OPPO Sans 4.0.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css?v=20261228f">
+  <link rel="stylesheet" href="css/djs.css?v=20261228f">
 </head>
 <body class="djs-body">
   <main class="long-frame" style="--h: 9345">
     <div class="long djs-page">
-      <div class="cover"><img src="assets/djs/cover.png" alt=""></div>
+      <div class="cover"><img src="assets/djs/cover.webp" alt=""></div>
 
       <a class="page-logo" href="index.html"><img src="assets/logo.svg" alt="YSY STUDIO"></a>
       <a class="djs-back" href="index.html#work">
@@ -26,32 +27,32 @@
 
       <p class="h" style="top:2260px">颜色系统</p>
       <p class="copy" style="top:2327px">通过对原网站的提炼，再经过反复推敲和验证，最终得到全新的主题色。然后根据新的主题色使用HSB 色彩模型调试出系统色和中性色以及扩展色。为了让设计变得更有趣我们借鉴了Ant Design调色公式，给每个颜色都衍生出了一套色板，方便后续的设计研究。</p>
-      <div class="palette" style="left:987px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-1.png" alt=""></div>
-      <div class="palette" style="left:1246px;top:2279px;width:228px;height:406px"><img src="assets/djs/palette-2.png" alt=""></div>
-      <div class="palette" style="left:1506px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-3.png" alt=""></div>
-      <div class="palette" style="left:987px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-4.png" alt=""></div>
-      <div class="palette" style="left:1246px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-5.png" alt=""></div>
-      <div class="palette" style="left:1506px;top:2715px;width:227px;height:406px"><img src="assets/djs/palette-6.png" alt=""></div>
+      <div class="palette" style="left:987px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-1.webp" alt=""></div>
+      <div class="palette" style="left:1246px;top:2279px;width:228px;height:406px"><img src="assets/djs/palette-2.webp" alt=""></div>
+      <div class="palette" style="left:1506px;top:2279px;width:227px;height:406px"><img src="assets/djs/palette-3.webp" alt=""></div>
+      <div class="palette" style="left:987px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-4.webp" alt=""></div>
+      <div class="palette" style="left:1246px;top:2716px;width:227px;height:405px"><img src="assets/djs/palette-5.webp" alt=""></div>
+      <div class="palette" style="left:1506px;top:2715px;width:227px;height:406px"><img src="assets/djs/palette-6.webp" alt=""></div>
 
       <p class="h" style="top:3340px">字体规范</p>
       <div class="copy" style="top:3407px">
         <p>通过调研我们发现绝大多数的用户都使用的是低配办公电脑，极少数用户使用苹果电脑甚至自己的电脑设备，所以普通中文字体的选用我们采用macOS和Windows系统字体PingFang SC和Microsoft YaHei。英文和部分特大型数字我们采用谷歌免费商用字体Nunito来增加页面的设计感。</p>
         <p>然后我们对旧网站的页面结构进行分析，收集出现的不同字号和字重的数量，并对其整理优化，得到了字体组件库。</p>
       </div>
-      <div class="shot type-shot"><img src="assets/djs/type.png" alt=""></div>
+      <div class="shot type-shot"><img src="assets/djs/type.webp" alt=""></div>
 
       <p class="h" style="top:4420px">布局规范</p>
       <p class="copy" style="top:4487px">经过对旧网站的信息采集和产品功能说明的拆解，整套系统将在24栅格的基础上展开。网站整体结构依旧是抽屉导航栏的布局，但由于前期研发没有考虑下拉和英文的环境，这次我们采用弹性布局，并制定好比例参数。</p>
-      <div class="shot layout-shot"><img src="assets/djs/layout.png" alt=""></div>
+      <div class="shot layout-shot"><img src="assets/djs/layout.webp" alt=""></div>
 
       <p class="h" style="top:5500px">抽屉组件规范</p>
       <div class="copy" style="top:5567px">
         <p>旧网站最需要关注的问题是交互操作的反馈形式，很多地方过于直接甚至不礼貌。这里需要对所有界面交互的权重重新进行定义。在此期间需要引入一个很关键的组件——抽屉。</p>
         <p>抽屉组件是一个可以不中断当前操作并且表现能力强的相对温和的反馈组件。在旧网站中很多表单、时间轴、长文消息都很适合这个组件。介于功能需求抽屉组件会出现叠加现象。这里的叠加规则也是根据高层级抽屉和低层级抽屉不同形态进行规律展开的。</p>
       </div>
-      <div class="drawer-fig" style="left:1002px;top:5487px;width:283px;height:370px"><img src="assets/djs/drawer-1.png" alt=""></div>
-      <div class="drawer-fig" style="left:1560px;top:5485px;width:216px;height:372px"><img src="assets/djs/drawer-2.png" alt=""></div>
-      <div class="drawer-fig" style="left:1002px;top:5960px;width:774px;height:436px"><img src="assets/djs/drawer-3.png" alt=""></div>
+      <div class="drawer-fig" style="left:1002px;top:5487px;width:283px;height:370px"><img src="assets/djs/drawer-1.webp" alt=""></div>
+      <div class="drawer-fig" style="left:1560px;top:5485px;width:216px;height:372px"><img src="assets/djs/drawer-2.webp" alt=""></div>
+      <div class="drawer-fig" style="left:1002px;top:5960px;width:774px;height:436px"><img src="assets/djs/drawer-3.webp" alt=""></div>
 
       <p class="h" style="top:6580px">图标</p>
       <p class="copy copy-wide" style="top:6647px">图标是基于24px*24px定制。对于其他大小尺寸的图标需经过矢量专曲再进行进行等比缩放进行使用。</p>

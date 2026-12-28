@@ -18,19 +18,26 @@ function createMagicWheel(options) {
   const wheelCy = 3381 / 2;
 
   let armed = false;
+  let running = true;
+  let raf = 0;
   let angle = 10;
+  let drawnAngle = null;
   let toastTimer = 0;
   let pointerX = 0;
   let pointerY = 0;
   let pointerKnown = false;
+  let pointerDirty = false;
   let inRing = false;
   let lastTick = performance.now();
   let hotCard = null;
   let audioCtx = null;
   let tickBuffer = null;
+  let lastWheelTime = 0;
+  let glideTarget = null;
   const autoSpeed = 360 / 72;
   const direction = options.direction === "counterclockwise" ? -1 : 1;
   const detent = 20;
+  const glideMs = 200;
 
   function showToast() {
     if (!toast) return;
@@ -75,13 +82,19 @@ function createMagicWheel(options) {
     return x - HALF;
   }
 
-  function place(card, theta) {
+  function cardBox(theta) {
     const rad = theta * Math.PI / 180;
     const stageX = stageCx + RADIUS * Math.sin(rad);
     const stageY = stageCy - RADIUS * Math.cos(rad);
-    card.style.left = (stageX + 735 - 170.5) + "px";
-    card.style.top = (stageY - 302 - 214.5) + "px";
-    card.style.setProperty("--rot", (-theta) + "deg");
+    return {
+      left: stageX + 735 - 170.5,
+      top: stageY - 302 - 214.5
+    };
+  }
+
+  function place(card, theta) {
+    const box = cardBox(theta);
+    card.style.transform = "translate(" + box.left + "px," + box.top + "px) rotate(" + theta + "deg)";
   }
 
   function slot(index) {
@@ -104,17 +117,20 @@ function createMagicWheel(options) {
         card.style.visibility = "hidden";
       }
     });
+    drawnAngle = angle;
   }
 
   layoutCards();
 
   let ringInner = Infinity;
   let ringOuter = 0;
-  wheel.querySelectorAll(".card").forEach((card) => {
+  cards.forEach((card, index) => {
     if (card.style.visibility === "hidden") return;
-    const left = parseFloat(card.style.left);
-    const top = parseFloat(card.style.top);
-    const radius = Math.hypot(left + 170.5 - wheelCx, top + 214.5 - wheelCy);
+    let p = slot(index) % LOOP;
+    if (p < 0) p += LOOP;
+    const theta = LOOP <= CIRCLE ? wrap(slot(index)) : p - CIRCLE / 2;
+    const box = cardBox(theta);
+    const radius = Math.hypot(box.left + 170.5 - wheelCx, box.top + 214.5 - wheelCy);
     ringInner = Math.min(ringInner, radius - 214.5);
     ringOuter = Math.max(ringOuter, radius + 214.5);
   });
@@ -149,12 +165,24 @@ function createMagicWheel(options) {
     click.start(t);
   }
 
-  function turnBy(delta) {
-    const next = angle + delta;
-    const steps = Math.abs(Math.floor(next / detent) - Math.floor(angle / detent));
-    angle = next;
+  function playSteps(from, to) {
+    const steps = Math.abs(Math.floor(to / detent) - Math.floor(from / detent));
     const count = Math.min(steps, 6);
     for (let i = 0; i < count; i++) window.setTimeout(playTick, i * 32);
+  }
+
+  function turnBy(delta) {
+    const next = angle + delta;
+    playSteps(angle, next);
+    angle = next;
+    glideTarget = null;
+  }
+
+  function glideBy(delta) {
+    if (glideTarget == null) glideTarget = angle;
+    const next = glideTarget + delta;
+    playSteps(glideTarget, next);
+    glideTarget = next;
   }
 
   function wheelPoint(clientX, clientY) {
@@ -181,6 +209,7 @@ function createMagicWheel(options) {
     pointerX = event.clientX;
     pointerY = event.clientY;
     pointerKnown = true;
+    pointerDirty = true;
     inRing = pointInRing(pointerX, pointerY) && !coveredByChrome(pointerX, pointerY);
   }
 
@@ -200,6 +229,14 @@ function createMagicWheel(options) {
     return event.deltaY;
   }
 
+  function isCoarseWheel(event, now) {
+    const gap = now - lastWheelTime;
+    lastWheelTime = now;
+    if (event.deltaMode !== 0) return true;
+    if (!Number.isInteger(event.deltaY)) return false;
+    return Math.abs(wheelPixels(event)) >= 40 && gap > 24;
+  }
+
   function onPointerMove(event) { rememberPointer(event); }
 
   function onWheel(event) {
@@ -210,23 +247,54 @@ function createMagicWheel(options) {
     }
     if (!inRing) return;
     event.preventDefault();
-    turnBy(wheelPixels(event) * 0.16);
+    const delta = wheelPixels(event) * 0.16;
+    if (isCoarseWheel(event, performance.now())) glideBy(delta);
+    else turnBy(delta);
   }
 
   window.addEventListener("pointermove", onPointerMove);
   window.addEventListener("wheel", onWheel, { passive: false });
 
   function turnWheel(now) {
+    if (!running) {
+      raf = 0;
+      return;
+    }
     const dt = Math.min(0.05, (now - lastTick) / 1000);
     lastTick = now;
-    if (!inRing) angle += autoSpeed * dt;
-    layoutCards();
-    updateHot();
-    requestAnimationFrame(turnWheel);
+    if (glideTarget != null) {
+      const diff = glideTarget - angle;
+      if (Math.abs(diff) < 0.02) {
+        angle = glideTarget;
+        glideTarget = null;
+      } else {
+        angle += diff * (1 - Math.pow(0.0008, dt / (glideMs / 1000)));
+      }
+    } else if (!inRing) {
+      angle += autoSpeed * dt;
+    }
+    const moved = drawnAngle !== angle;
+    if (moved) layoutCards();
+    if (moved || pointerDirty) {
+      updateHot();
+      pointerDirty = false;
+    }
+    raf = requestAnimationFrame(turnWheel);
   }
-  requestAnimationFrame(turnWheel);
+
+  function startLoop() {
+    if (!running || raf) return;
+    lastTick = performance.now();
+    raf = requestAnimationFrame(turnWheel);
+  }
+
+  startLoop();
 
   return {
-    setArmed(value) { armed = !!value; }
+    setArmed(value) { armed = !!value; },
+    setRunning(value) {
+      running = !!value;
+      if (running) startLoop();
+    }
   };
 }

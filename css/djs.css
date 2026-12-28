@@ -1,6 +1,6 @@
 @font-face {
   font-family: "OPPO Sans 4.0";
-  src: url("../fonts/OPPO Sans 4.0.ttf") format("truetype");
+  src: url("../fonts/OPPO Sans 4.0.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -10,6 +10,8 @@ body.djs-body {
   background: #f3f4f6;
   background-image: none;
 }
+
+body.djs-body::before { display: none; }
 
 .djs-page {
   --view: calc(100vw / var(--fit));

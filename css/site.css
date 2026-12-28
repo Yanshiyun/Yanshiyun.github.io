@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Site Sans";
-  src: url("../fonts/AlibabaPuHuiTi-Regular.ttf") format("truetype");
+  src: url("../fonts/AlibabaPuHuiTi-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Site Sans";
-  src: url("../fonts/AlibabaPuHuiTi-Medium.ttf") format("truetype");
+  src: url("../fonts/AlibabaPuHuiTi-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -28,8 +28,11 @@
 
 html, body {
   margin: 0;
-  background: var(--paper);
 }
+
+html { background: var(--paper); }
+
+body { background: transparent; }
 
 html { height: 100%; }
 
@@ -38,10 +41,14 @@ body.home {
   overflow: hidden;
 }
 
-body {
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image: radial-gradient(rgba(67, 59, 53, 0.18) 1.15px, transparent 1.25px);
   background-size: 18px 18px;
-  background-attachment: fixed;
 }
 
 button, a { font: inherit; color: inherit; }
@@ -197,6 +204,8 @@ button, a { font: inherit; color: inherit; }
 
 .card {
   position: absolute;
+  left: 0;
+  top: 0;
   width: 341px;
   height: 429px;
   padding: 0;
@@ -207,10 +216,10 @@ button, a { font: inherit; color: inherit; }
   color: #000;
   background: none;
   overflow: visible;
-  transform: rotate(calc(var(--rot) * -1));
   transform-origin: center center;
   pointer-events: auto;
   cursor: pointer;
+  will-change: transform;
 }
 
 .card-face {
